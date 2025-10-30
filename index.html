@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Letter to Santa</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Simple Navbar -->
+    <header class="topbar">
+      <nav>
+        <a class="brand" href="#hero">Letter to Santa</a>
+        <a href="#wish">Make a Wish</a>
+        <a href="#ideas">Ideas</a>
+        <a href="https://www.noradsanta.org/" target="_blank">Track Santa ↗</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div class="hero-text">
+        <h1>Letter to Santa</h1>
+        <p>Write your wish and send it to Santa!</p>
+        <a class="btn" href="#wish">Make a Wish ↓</a>
+      </div>
+    </section>
+
+    <!-- Wish Form -->
+    <section id="wish" class="section">
+      <h2>Send Your Wish</h2>
+      <form class="wish-form" action="#thanks" method="get">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="James" />
+
+        <label for="wishText">I wish for...</label>
+        <input
+          id="wishText"
+          name="wish"
+          type="text"
+          placeholder="iPhone 17"
+          required
+        />
+
+        <button type="submit" class="btn send">Send to Santa</button>
+        <button type="reset" class="btn outline">Clear</button>
+      </form>
+    </section>
+
+    <!-- Ideas -->
+    <section id="ideas" class="section light">
+      <h2>Wish Ideas</h2>
+      <ul class="ideas">
+        <li>Education: books, puzzles, science kits</li>
+        <li>Sports: badminton racket, jump rope</li>
+        <li>Creativity: sketchbook, craft kit, coding course</li>
+      </ul>
+      <p class="links">
+        <a
+          href="https://www.uncommongoods.com/gifts/christmas/christmas-gifts?srsltid=AfmBOoqvRU4SjCCBm-wvLP8MrjhiuFWvNIARBDPMrNVzG_faJelTjVmt"
+          target="_blank"
+          >More ideas</a
+        >
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Letter to Santa by James Andrew Wijaya</p>
+      <p>
+        <a href="#hero">Home</a> · <a href="#wish">Make a Wish</a> ·
+        <a href="#ideas">Ideas</a>
+      </p>
+    </footer>
+  </body>
+</html>
